@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "LiveLyrics.Contracts/1.0.0": {
+        "runtime": {
+          "LiveLyrics.Contracts.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LiveLyrics.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "LiveLyrics.Infrastructure/1.0.0": {
+        "dependencies": {
+          "LiveLyrics.Application": "1.0.0",
+          "LiveLyrics.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LiveLyrics.Infrastructure.dll": {}
+        }
+      },
+      "LiveLyrics.Application/1.0.0": {
+        "dependencies": {
+          "LiveLyrics.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LiveLyrics.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LiveLyrics.Domain/1.0.0": {
+        "runtime": {
+          "LiveLyrics.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LiveLyrics.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LiveLyrics.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LiveLyrics.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

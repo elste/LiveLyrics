@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "2ID/n71aX4U=",
+  "success": true,
+  "projectFilePath": "/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Api/LiveLyrics.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/ste/.nuget/packages/microsoft.aspnetcore.openapi/11.0.0/microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "/home/ste/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

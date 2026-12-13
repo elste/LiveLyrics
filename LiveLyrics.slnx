@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="LiveLyrics.Api/LiveLyrics.Api.csproj" />
+  <Project Path="LiveLyrics.Application.Tests/LiveLyrics.Application.Tests.csproj" />
+  <Project Path="LiveLyrics.Application/LiveLyrics.Application.csproj" />
+  <Project Path="LiveLyrics.Contracts/LiveLyrics.Contracts.csproj" />
+  <Project Path="LiveLyrics.Domain.Tests/LiveLyrics.Domain.Tests.csproj" />
+  <Project Path="LiveLyrics.Domain/LiveLyrics.Domain.csproj" />
+  <Project Path="LiveLyrics.Infrastructure/LiveLyrics.Infrastructure.csproj" />
+  <Project Path="LiveLyrics.Mpd.Tests/LiveLyrics.Mpd.Tests.csproj" />
+  <Project Path="LiveLyrics.Mpd/LiveLyrics.Mpd.csproj" />
+</Solution>

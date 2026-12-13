@@ -1,0 +1,17 @@
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Infrastructure.deps.json
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Infrastructure.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Infrastructure.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Application.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Domain.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Application.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/bin/Debug/net11.0/LiveLyrics.Domain.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.csproj.AssemblyReference.cache
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.AssemblyInfoInputs.cache
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.AssemblyInfo.cs
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.csproj.CoreCompileInputs.cache
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyri.509F57F0.Up2Date
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/refint/LiveLyrics.Infrastructure.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/LiveLyrics.Infrastructure.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Infrastructure/obj/Debug/net11.0/ref/LiveLyrics.Infrastructure.dll

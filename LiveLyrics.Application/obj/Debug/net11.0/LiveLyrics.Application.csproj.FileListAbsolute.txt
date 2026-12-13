@@ -1,0 +1,15 @@
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/bin/Debug/net11.0/LiveLyrics.Application.deps.json
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/bin/Debug/net11.0/LiveLyrics.Application.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/bin/Debug/net11.0/LiveLyrics.Application.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/bin/Debug/net11.0/LiveLyrics.Domain.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/bin/Debug/net11.0/LiveLyrics.Domain.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.csproj.AssemblyReference.cache
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.AssemblyInfoInputs.cache
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.AssemblyInfo.cs
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.csproj.CoreCompileInputs.cache
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyri.8B2F2166.Up2Date
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/refint/LiveLyrics.Application.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/LiveLyrics.Application.pdb
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Application/obj/Debug/net11.0/ref/LiveLyrics.Application.dll
