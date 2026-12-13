@@ -10,3 +10,4 @@
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain/obj/Debug/net11.0/LiveLyrics.Domain.pdb
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain/obj/Debug/net11.0/ref/LiveLyrics.Domain.dll
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain/obj/Debug/net11.0/LiveLyri.4E491E24.Up2Date
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain/obj/Debug/net11.0/LiveLyrics.Domain.sourcelink.json

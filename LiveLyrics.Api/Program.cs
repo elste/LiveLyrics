@@ -1,11 +1,24 @@
 using LiveLyrics.Application.Abstractions;
+using LiveLyrics.Application.LiveEvents.Create;
+using LiveLyrics.Contracts.LiveEvents;
+using LiveLyrics.Infrastructure.Persistence;
+using LiveLyrics.Infrastructure.Persistence.Repositories;
 using LiveLyrics.Mpd;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.Configure<MpdOptions>(builder.Configuration.GetSection("Mpd"));
 
 builder.Services.AddSingleton<IMpdClient, MpdClient>();
+
+builder.Services.AddDbContext<LiveLyricsDbContext>(options =>
+    options.UseSqlite(builder.Configuration.GetConnectionString("LiveLyrics")));
+
+builder.Services.AddScoped<ILiveEventRepository, LiveEventRepository>();
+
+builder.Services.AddScoped<CreateLiveEventHandler>();
+
 
 builder.Services.AddOpenApi();
 
@@ -61,5 +74,19 @@ app.MapGet("/api/mpd/playlists", async (IMpdClient mpdClient, CancellationToken 
             statusCode: StatusCodes.Status502BadGateway);
     }
 });
+
+app.MapPost("/api/live-events", async (CreateLiveEventRequest request, CreateLiveEventHandler handler, CancellationToken cancellationToken) =>
+{
+    var command = new CreateLiveEventCommand(request.Name);
+    var result = await handler.HandleAsync(command, cancellationToken);
+
+    var response = new CreateLiveEventResponse(
+        result.Id,
+        result.Name,
+        result.Status.ToString());
+
+    return Results.Created($"/api/live-events/{result.Id}", response);
+});
+
 
 app.Run();

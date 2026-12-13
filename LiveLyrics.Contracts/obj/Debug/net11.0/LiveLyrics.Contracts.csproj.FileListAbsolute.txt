@@ -10,3 +10,4 @@
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Contracts/obj/Debug/net11.0/LiveLyrics.Contracts.pdb
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Contracts/obj/Debug/net11.0/ref/LiveLyrics.Contracts.dll
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Contracts/obj/Debug/net11.0/LiveLyri.481D89F3.Up2Date
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Contracts/obj/Debug/net11.0/LiveLyrics.Contracts.sourcelink.json

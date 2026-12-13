@@ -94,3 +94,8 @@
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/obj/Debug/net11.0/LiveLyrics.Domain.Tests.pdb
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/obj/Debug/net11.0/LiveLyrics.Domain.Tests.genruntimeconfig.cache
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/obj/Debug/net11.0/ref/LiveLyrics.Domain.Tests.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/obj/Debug/net11.0/LiveLyrics.Domain.Tests.sourcelink.json
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/bin/Debug/net11.0/.msCoverageSourceRootsMapping_LiveLyrics.Domain.Tests
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/bin/Debug/net11.0/CoverletSourceRootsMapping_LiveLyrics.Domain.Tests
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/bin/Debug/net11.0/LiveLyrics.Domain.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Domain.Tests/bin/Debug/net11.0/LiveLyrics.Domain.pdb

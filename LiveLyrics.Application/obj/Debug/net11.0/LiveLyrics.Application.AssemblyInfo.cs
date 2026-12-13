@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LiveLyrics.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e49974886bbb378750719ec1f4978d542a50bbf")]
 [assembly: System.Reflection.AssemblyProductAttribute("LiveLyrics.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LiveLyrics.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

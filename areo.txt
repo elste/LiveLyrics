@@ -1,0 +1,6 @@
+1. creare un livevent
+2. aggiungere/rimuovere/riordinare/riprodurre canzoni del livevent
+3. editare lrc di una canzone (per ora basta una semplice textarea).
+
+
+Implementiamo ognuna di queste funzionalità una alla volta passo dopo passo in modo minimale in modo da ottenere il poc rapidamente

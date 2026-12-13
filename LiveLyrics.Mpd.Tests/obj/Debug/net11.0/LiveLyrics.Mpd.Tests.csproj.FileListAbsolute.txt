@@ -102,3 +102,4 @@
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Mpd.Tests/obj/Debug/net11.0/LiveLyrics.Mpd.Tests.pdb
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Mpd.Tests/obj/Debug/net11.0/LiveLyrics.Mpd.Tests.genruntimeconfig.cache
 /mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Mpd.Tests/obj/Debug/net11.0/ref/LiveLyrics.Mpd.Tests.dll
+/mnt/DATA/Progetti/dot.net/LiveLyrics/LiveLyrics.Mpd.Tests/obj/Debug/net11.0/LiveLyrics.Mpd.Tests.sourcelink.json

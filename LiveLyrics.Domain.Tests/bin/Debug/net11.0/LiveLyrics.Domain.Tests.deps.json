@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v11.0": {
       "LiveLyrics.Domain.Tests/1.0.0": {
         "dependencies": {
+          "LiveLyrics.Domain": "1.0.0",
           "Microsoft.NET.Test.Sdk": "17.14.1",
           "xunit": "2.9.3"
         },
@@ -408,6 +409,14 @@
             "localPath": "xunit.execution.dotnet.dll"
           }
         }
+      },
+      "LiveLyrics.Domain/1.0.0": {
+        "runtime": {
+          "LiveLyrics.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -493,6 +502,11 @@
       "sha512": "sha512-yMb6vMESlSrE3Wfj7V6cjQ3S4TXdXpRqYeNEI3zsX31uTsGMJjEw6oD5F5u1cHnMptjhEECnmZSsPxB6ChZHDQ==",
       "path": "xunit.extensibility.execution/2.9.3",
       "hashPath": "xunit.extensibility.execution.2.9.3.nupkg.sha512"
+    },
+    "LiveLyrics.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }
